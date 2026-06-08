@@ -1,0 +1,119 @@
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:20:30 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:20:30 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:20:30 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:20:30 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:20:30 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:20:30 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:20:30 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:20:30 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:20:30 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:20:30 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:20:30 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:20:30 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:20:30 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005'}
+2026-06-08 12:20:30 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005'}
+2026-06-08 12:20:30 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005'}
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:20:30 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:20:30 | INFO     | trading_bot |   orderId     : 178090143070
+2026-06-08 12:20:30 | INFO     | trading_bot |   orderId     : 178090143070
+2026-06-08 12:20:30 | INFO     | trading_bot |   orderId     : 178090143070
+2026-06-08 12:20:30 | INFO     | trading_bot |   status      : FILLED
+2026-06-08 12:20:30 | INFO     | trading_bot |   status      : FILLED
+2026-06-08 12:20:30 | INFO     | trading_bot |   status      : FILLED
+2026-06-08 12:20:30 | INFO     | trading_bot |   executedQty : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot |   executedQty : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot |   executedQty : 0.005
+2026-06-08 12:20:30 | INFO     | trading_bot |   avgPrice    : 65000.00
+2026-06-08 12:20:30 | INFO     | trading_bot |   avgPrice    : 65000.00
+2026-06-08 12:20:30 | INFO     | trading_bot |   avgPrice    : 65000.00
+2026-06-08 12:20:30 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:20:30 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:20:30 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:21:11 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:21:11 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:21:11 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:21:11 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:21:11 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:21:11 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:21:11 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005'}
+2026-06-08 12:21:11 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:21:11 | INFO     | trading_bot |   orderId     : 178090147138
+2026-06-08 12:21:11 | INFO     | trading_bot |   status      : FILLED
+2026-06-08 12:21:11 | INFO     | trading_bot |   executedQty : 0.005
+2026-06-08 12:21:11 | INFO     | trading_bot |   avgPrice    : 65000.00
+2026-06-08 12:21:11 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:21:25 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:21:25 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:21:25 | INFO     | trading_bot |   Side   : SELL
+2026-06-08 12:21:25 | INFO     | trading_bot |   Type   : LIMIT
+2026-06-08 12:21:25 | INFO     | trading_bot |   Qty    : 0.002
+2026-06-08 12:21:25 | INFO     | trading_bot |   Price  : 68000
+2026-06-08 12:21:25 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.002 price=68000
+2026-06-08 12:21:25 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.002', 'price': '68000', 'timeInForce': 'GTC'}
+2026-06-08 12:21:25 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:21:25 | INFO     | trading_bot |   orderId     : 178090148580
+2026-06-08 12:21:25 | INFO     | trading_bot |   status      : NEW
+2026-06-08 12:21:25 | INFO     | trading_bot |   executedQty : 0.0
+2026-06-08 12:21:25 | INFO     | trading_bot |   avgPrice    : 68000
+2026-06-08 12:21:25 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:24:51 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:24:51 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:24:51 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:24:51 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:24:51 | INFO     | trading_bot |   Qty    : 20
+2026-06-08 12:24:51 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=20 price=N/A
+2026-06-08 12:24:51 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '20'}
+2026-06-08 12:24:51 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:24:51 | INFO     | trading_bot |   orderId     : 178090169121
+2026-06-08 12:24:51 | INFO     | trading_bot |   status      : FILLED
+2026-06-08 12:24:51 | INFO     | trading_bot |   executedQty : 20
+2026-06-08 12:24:51 | INFO     | trading_bot |   avgPrice    : 65000.00
+2026-06-08 12:24:51 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:30:03 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:30:03 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:30:03 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:30:03 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:30:03 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:30:03 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:30:03 | DEBUG    | trading_bot | API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.005', 'timestamp': 1780902003603, 'signature': '06fab912f31ea833ee1f6e915e2771845301304a9baac60a3913af443f43b8c0'}
+2026-06-08 12:30:04 | DEBUG    | trading_bot | API response 400 {"code":-1022,"msg":"Signature for this request is not valid."}
+2026-06-08 12:30:04 | ERROR    | trading_bot | API error /fapi/v1/order 400 {'code': -1022, 'msg': 'Signature for this request is not valid.'}
+2026-06-08 12:30:04 | ERROR    | trading_bot | Unexpected error /fapi/v1/order Binance API error (400): {'code': -1022, 'msg': 'Signature for this request is not valid.'}
+2026-06-08 12:30:04 | ERROR    | trading_bot | Failed to place order: Binance API error (400): {'code': -1022, 'msg': 'Signature for this request is not valid.'}
+2026-06-08 12:32:34 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:32:35 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:32:35 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:32:35 | INFO     | trading_bot |   Type   : MARKET
+2026-06-08 12:32:35 | INFO     | trading_bot |   Qty    : 0.005
+2026-06-08 12:32:35 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.005 price=N/A
+2026-06-08 12:32:35 | DEBUG    | trading_bot | API POST /fapi/v1/order query_string=quantity=0.005&side=BUY&signature=baac29feb0084875079d02cdd8f36206d6f2b0435a6bdf9094be499cf023de3f&symbol=BTCUSDT&timestamp=1780902155023&type=MARKET
+2026-06-08 12:32:35 | DEBUG    | trading_bot | API response 200 {"orderId":14482541725,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"ViJHE87ylD8XMeea55nwXQ","price":"0.00","origQty":"0.0050","executedQty":"0.0000","cumQty":"0.0000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780902155693}
+2026-06-08 12:32:35 | INFO     | trading_bot | API success /fapi/v1/order {'orderId': 14482541725, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'ViJHE87ylD8XMeea55nwXQ', 'price': '0.00', 'origQty': '0.0050', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1780902155693}
+2026-06-08 12:32:35 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:32:35 | INFO     | trading_bot |   orderId     : 14482541725
+2026-06-08 12:32:35 | INFO     | trading_bot |   status      : NEW
+2026-06-08 12:32:35 | INFO     | trading_bot |   executedQty : 0.0000
+2026-06-08 12:32:35 | INFO     | trading_bot |   avgPrice    : N/A
+2026-06-08 12:32:35 | INFO     | trading_bot |   Result      : SUCCESS
+2026-06-08 12:46:38 | INFO     | trading_bot | --- Order Request Summary ---
+2026-06-08 12:46:38 | INFO     | trading_bot |   Symbol : BTCUSDT
+2026-06-08 12:46:38 | INFO     | trading_bot |   Side   : BUY
+2026-06-08 12:46:38 | INFO     | trading_bot |   Type   : LIMIT
+2026-06-08 12:46:38 | INFO     | trading_bot |   Qty    : 20
+2026-06-08 12:46:38 | INFO     | trading_bot |   Price  : 100
+2026-06-08 12:46:38 | INFO     | trading_bot | Placing order: symbol=BTCUSDT side=BUY type=LIMIT qty=20 price=100
+2026-06-08 12:46:38 | INFO     | trading_bot | DEMO MODE: Simulating API POST /fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '20', 'price': '100', 'timeInForce': 'GTC'}
+2026-06-08 12:46:38 | INFO     | trading_bot | --- Order Response ---
+2026-06-08 12:46:38 | INFO     | trading_bot |   orderId     : 178090299879
+2026-06-08 12:46:38 | INFO     | trading_bot |   status      : NEW
+2026-06-08 12:46:38 | INFO     | trading_bot |   executedQty : 0.0
+2026-06-08 12:46:38 | INFO     | trading_bot |   avgPrice    : 100
+2026-06-08 12:46:38 | INFO     | trading_bot |   Result      : SUCCESS
